@@ -124,7 +124,8 @@ func copyExportedFields(expected interface{}) interface{} {
 		}
 		for i := 0; i < expectedValue.Len(); i++ {
 			index := expectedValue.Index(i)
-			if isNil(index) {
+			element := index.Interface()
+			if isNil(element) {
 				continue
 			}
 			unexportedRemoved := copyExportedFields(index.Interface())
