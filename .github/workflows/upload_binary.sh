@@ -17,7 +17,7 @@
 set -e
 
 # Uploads a file to NGC if the tag does not exist.
-# Usage: ./uploadVersion.sh <resource:tag> --source <file> [other-args...]
+# Usage: ./upload_binary.sh <resource:tag> --source <file> [other-args...]
 
 # NOTE: this file is kept byte-identical with
 # generator/templates/workflows/workflows/upload_binary.sh, which the generator
